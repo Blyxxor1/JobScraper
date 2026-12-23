@@ -364,7 +364,6 @@ async def handle_callback(update, context):
 
 
 async def handle_error(update, context):
-    # Exception URLs may contain the bot token. Log only the exception class.
     logger.error("Bot operation failed: %s", type(context.error).__name__)
     if update and update.effective_message:
         await update.effective_message.reply_text(
