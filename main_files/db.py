@@ -69,7 +69,6 @@ def save_jobs_to_db(jobs):
 
 
 def _pattern(text):
-    # User input is a literal substring, including % and _.
     return "%" + text.replace("\\", "\\\\").replace("%", "\\%").replace("_", "\\_") + "%"
 
 
