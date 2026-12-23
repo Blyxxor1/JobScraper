@@ -5,7 +5,6 @@ from urllib.parse import urlsplit, urlunsplit
 from bs4 import BeautifulSoup
 import requests
 
-# Public guest search for Ukraine. Stops on a server rejection or sign-in page.
 SEARCH_URL = "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search"
 PAGE_SIZE = 10
 
