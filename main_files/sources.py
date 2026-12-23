@@ -1,4 +1,3 @@
-"""Shared source names and public search links."""
 from urllib.parse import urlencode
 
 SOURCES = {
